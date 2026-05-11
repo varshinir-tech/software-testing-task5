@@ -25,12 +25,14 @@ time.sleep(3)
 
 # Add product to cart
 driver.find_element(By.ID, "add-to-cart-sauce-labs-backpack").click()
-
+time.sleep(3)
 # Open cart
 driver.find_element(By.CLASS_NAME, "shopping_cart_link").click()
+time.sleep(3)
 
 # Click checkout
 driver.find_element(By.ID, "checkout").click()
+time.sleep(3)
 
 # Fill checkout form
 driver.find_element(By.ID, "first-name").send_keys("Varshini")
